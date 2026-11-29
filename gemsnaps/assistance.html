@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GemSnaps — Assistance</title>
+<meta name="description" content="Assistance et questions fréquentes du jeu GemSnaps.">
+<link rel="icon" href="icone.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap">
+<style>
+  /* Page autonome (aucune ressource externe), aux couleurs du jeu : papier crème, trait d'encre, titres en Lilita One */
+  
+  :root { --ink:#24160d; --paper:#fff1d6; --paper-lo:#ead2a6; --wood:#a2632f; --red:#e2483d; --text:#3b2614; --muted:#7a5a3c; }
+  * { box-sizing:border-box; }
+  html { background:#2b1a0e; }
+  body { margin:0; min-height:100vh; color:var(--text); font:17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background:radial-gradient(ellipse at 50% 0, rgba(255,200,120,.18), transparent 60%),
+      repeating-linear-gradient(90deg, rgba(36,22,13,.45) 0 4px, rgba(255,225,180,.08) 4px 6px, transparent 6px 110px),
+      linear-gradient(#8f5426, #5c3214); padding:84px 16px 48px; }
+  .card { max-width:760px; margin:0 auto; background:var(--paper); border:4px solid var(--ink); border-radius:24px;
+    box-shadow:inset 0 5px 0 #fffaf0, inset 0 -8px 0 var(--paper-lo), 0 10px 0 var(--ink); padding:34px 30px 30px; position:relative; }
+  header { text-align:center; margin-bottom:22px; }
+  header img { width:112px; height:112px; display:block; margin:-96px auto 10px; border-radius:26px; border:4px solid var(--ink); box-shadow:0 6px 0 var(--ink); }
+  h1, h2 { font-family:'Lilita One', system-ui, sans-serif; font-weight:400; color:var(--ink); letter-spacing:.3px; line-height:1.2; }
+  h1 { font-size:34px; margin:0 0 6px; }
+  .ribbon { display:inline-block; font-family:'Lilita One', system-ui, sans-serif; color:var(--paper); background:var(--red); border:3px solid var(--ink);
+    border-radius:10px; padding:4px 16px 6px; box-shadow:0 4px 0 var(--ink); font-size:16px; letter-spacing:1px; }
+  .date { color:var(--muted); font-size:14px; margin-top:10px; }
+  h2 { font-size:24px; margin:28px 0 8px; padding-bottom:4px; border-bottom:3px dashed rgba(36,22,13,.25); }
+  p, li { margin:0 0 10px; }
+  ul { padding-left:22px; margin:0 0 12px; }
+  strong { color:var(--ink); }
+  a { color:#b33a1f; text-decoration-thickness:2px; text-underline-offset:2px; }
+  a:focus-visible { outline:3px solid var(--ink); outline-offset:2px; border-radius:3px; }
+  nav { text-align:center; margin:-8px 0 18px; font-size:15px; } nav a { margin:0 8px; }
+  footer { text-align:center; color:#f3dcb4; font-size:14px; margin-top:22px; }
+  @media (max-width:520px) { .card { padding:28px 18px 22px; border-radius:18px; } h1 { font-size:28px; } h2 { font-size:21px; } }
+</style>
+</head>
+<body>
+<main class="card">
+  <header>
+    <img src="icone.jpg" alt="" width="120" height="120">
+    <h1>Assistance</h1>
+    <span class="ribbon">GemSnaps</span>
+  </header>
+  <p>Un souci, une idée, un bug ? Écris-nous à <a href="mailto:antoinebrg6@gmail.com?subject=GemSnaps%20-%20assistance">antoinebrg6@gmail.com</a> en précisant ton téléphone (modèle et version) et ce qui s'est passé. Nous répondons en général sous 48 heures.</p>
+
+  <h2>Questions fréquentes</h2>
+  <p><strong>J'ai changé de téléphone, comment retrouver ma partie ?</strong><br>Ta progression est copiée dans ton compte iCloud (iPhone, iPad) ou Google Play Jeux (Android). Sur le nouveau téléphone, connecte-toi au même compte, ouvre GemSnaps : le jeu propose de récupérer la partie. Tu peux aussi aller dans <strong>Réglages › Sauvegarde en ligne</strong>.</p>
+  <p><strong>J'ai acheté « Sans pub » ou le pack de départ, mais je ne l'ai plus.</strong><br>Va dans la boutique du jeu et touche <strong>Restaurer mes achats</strong>, avec le même compte Apple ou Google que lors de l'achat.</p>
+  <p><strong>Un achat de crédits n'a pas été crédité.</strong><br>Ferme complètement le jeu et rouvre-le : l'achat en attente est crédité au lancement. Si ce n'est toujours pas le cas, écris-nous avec la date de l'achat.</p>
+  <p><strong>Comment changer mes choix de publicité ?</strong><br><strong>Réglages › Choix publicitaires</strong> dans le jeu ; sur iPhone, aussi Réglages › Confidentialité et sécurité › Suivi.</p>
+  <p><strong>Je n'apparais pas dans les classements.</strong><br>Connecte-toi à Game Center (Réglages de l'iPhone) ou à Google Play Jeux, puis rouvre le jeu.</p>
+  <p><strong>Comment effacer mes données ?</strong><br><strong>Réglages › Effacer la progression</strong> dans le jeu. Pour la copie en ligne, supprime les données de GemSnaps dans tes réglages iCloud ou Google Play Jeux. Voir aussi la <a href="index.html">politique de confidentialité</a>.</p>
+</main>
+<footer>GemSnaps · enioS · © 2026 Antoine Bourgoin<br><a href="index.html" style="color:#f3dcb4">Confidentialité</a> · <a href="assistance.html" style="color:#f3dcb4">Assistance</a> · <a href="en.html" style="color:#f3dcb4">English</a></footer>
+</body>
+</html>
